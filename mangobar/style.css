@@ -1,0 +1,81 @@
+@define-color base    #1b1a27;
+@define-color black   #31344f;
+@define-color blue    #6ba4f6;
+@define-color cyan    #5eb2e7;
+@define-color green   #4ec68c;
+@define-color magenta #ad7ef7;
+@define-color red     #e37ca8;
+@define-color white   #bec3ef;
+@define-color yellow  #f8e4bf;
+
+* {
+   font-family: "JetBrainsMono Nerd Font";
+   font-size: 15px;
+   color: @white;
+   background: @base;
+  }
+
+window {
+        background: @base;
+}
+
+#tags {
+        padding: 0 8px;
+        background: transparent;
+        color: @white;
+        border-radius: 0px;
+}
+
+#tags.active {
+        background: @base;
+        color: @blue;
+}
+
+#tags.urgent {
+        background: @red;
+        color: @base;
+}
+
+#custom-separator {
+    color: @green;
+    padding: 0 6px;
+}
+        
+
+#tags:hover {
+        background: @black;
+}
+
+#cpu,
+#memory,
+#clock,
+#clock-time,
+#custom-seperator,
+#pulseaudio {
+        padding: 0 10px;
+        background: transparent;
+        border-radius: 0px;
+}
+
+#tray {
+	padding: 0 6px;
+}
+
+#pulseaudio {
+    color: @green;
+    padding: 0 10px;
+}
+        
+
+#cpu {
+        color: @cyan;
+}
+
+#memory {
+        color: @green;
+}
+
+#clock,
+#clock-time {
+        color: @yellow;
+}                                                                   

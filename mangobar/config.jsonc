@@ -1,0 +1,35 @@
+{
+  "layer": "top",
+  "height": 30,
+
+  "modules-left": ["workspaces"],
+  "modules-center": [],
+  "modules-right": [ "pulseaudio", "custom/seperator", "clock#time", "tray"],
+
+  "workspaces": {
+          "hide-empty": false,
+          "tag-names": ["1", "2", "3", "4", "5"],
+          "on-click": "activate"
+  },
+
+	"custom/seperator": {
+					"format": "|"
+	},
+  
+  "tray": {
+  	"icon-size": 18,
+	"spacing": 6
+  },
+
+  "pulseaudio": {
+      "format": "VOL {volume}%",
+      "format-muted": "VOL muted",
+      "on-click": "pavucontrol",
+      "scroll-step": 5,
+      "tooltip": false
+ },
+
+  "clock#time": {
+          "format": "{:L%H:%M}"
+  }
+}                                                 
